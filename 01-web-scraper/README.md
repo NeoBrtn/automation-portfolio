@@ -1,5 +1,7 @@
 # 01 · Web scraper → CSV / Google Sheets
 
+![Preview](preview.png)
+
 ## The problem
 A client wants the full product catalog of a website (title, category, price, stock, rating) in a spreadsheet, kept up to date automatically, and wants to know when prices change.
 

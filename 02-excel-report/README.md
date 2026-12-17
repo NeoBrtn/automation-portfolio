@@ -1,5 +1,7 @@
 # 02 · Messy CSVs → clean Excel report
 
+![Preview](preview.png)
+
 ## The problem
 Three shops each send a weekly sales export, and every file is different:
 

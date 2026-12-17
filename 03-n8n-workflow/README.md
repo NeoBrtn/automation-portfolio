@@ -1,5 +1,7 @@
 # 03 · n8n workflow: quote form → Google Sheets → emails
 
+![Preview](preview.png)
+
 ## The problem
 A small business gets quote requests by email and phone. They get lost, nobody knows which ones were answered, and the big ones aren't spotted quickly.
 
