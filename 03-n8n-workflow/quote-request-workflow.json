@@ -1,0 +1,161 @@
+{
+  "name": "Quote request form → Google Sheets → emails",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Request a quote",
+        "formDescription": "Tell us what you need. We'll get back to you within 24 hours.",
+        "formFields": {
+          "values": [
+            { "fieldLabel": "Name", "requiredField": true },
+            { "fieldLabel": "Email", "fieldType": "email", "requiredField": true },
+            { "fieldLabel": "Company" },
+            {
+              "fieldLabel": "What do you need?",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  { "option": "Web scraping" },
+                  { "option": "Excel / Google Sheets automation" },
+                  { "option": "Workflow automation" },
+                  { "option": "Other" }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Budget",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  { "option": "< €200" },
+                  { "option": "€200 – €500" },
+                  { "option": "> €500" }
+                ]
+              }
+            },
+            { "fieldLabel": "Details", "fieldType": "textarea", "requiredField": true }
+          ]
+        },
+        "options": {}
+      },
+      "id": "a1b2c3d4-0001-4000-8000-000000000001",
+      "name": "Quote form",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [0, 300],
+      "webhookId": "5f1c9a7e-2d3b-4c8e-9f60-1a2b3c4d5e6f"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Normalize the form answers into clean columns and add a reference number.\nconst out = [];\nfor (const item of $input.all()) {\n  const f = item.json;\n  const submitted = new Date(f.submittedAt || Date.now());\n  const ref = 'Q-' + submitted.toISOString().slice(0, 10).replace(/-/g, '') + '-' + Math.floor(Math.random() * 9000 + 1000);\n  out.push({ json: {\n    reference: ref,\n    submitted_at: submitted.toISOString().replace('T', ' ').slice(0, 16),\n    name: (f['Name'] || '').trim().replace(/\\s+/g, ' '),\n    email: (f['Email'] || '').trim().toLowerCase(),\n    company: (f['Company'] || '').trim(),\n    need: f['What do you need?'] || '',\n    budget: f['Budget'] || 'Not specified',\n    details: (f['Details'] || '').trim(),\n    priority: f['Budget'] === '> €500' ? 'High' : 'Normal',\n    status: 'New'\n  }});\n}\nreturn out;"
+      },
+      "id": "a1b2c3d4-0002-4000-8000-000000000002",
+      "name": "Clean & add reference",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "url",
+          "value": "https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Leads"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "a1b2c3d4-0003-4000-8000-000000000003",
+      "name": "Add row to Leads sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [480, 300]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Clean & add reference').item.json.email }}",
+        "subject": "=We received your request ({{ $('Clean & add reference').item.json.reference }})",
+        "emailType": "text",
+        "message": "=Hello {{ $('Clean & add reference').item.json.name }},\n\nThanks for your request about \"{{ $('Clean & add reference').item.json.need }}\". We'll get back to you within 24 hours.\n\nYour reference: {{ $('Clean & add reference').item.json.reference }}\n\nBest regards",
+        "options": { "appendAttribution": false }
+      },
+      "id": "a1b2c3d4-0004-4000-8000-000000000004",
+      "name": "Confirmation to customer",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [720, 200],
+      "webhookId": "6a2d8b9f-3e4c-4d9f-8a71-2b3c4d5e6f70"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "strict" },
+          "conditions": [
+            {
+              "id": "c0ffee00-0000-4000-8000-000000000001",
+              "leftValue": "={{ $('Clean & add reference').item.json.priority }}",
+              "rightValue": "High",
+              "operator": { "type": "string", "operation": "equals" }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a1b2c3d4-0005-4000-8000-000000000005",
+      "name": "Budget > €500?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [720, 420]
+    },
+    {
+      "parameters": {
+        "sendTo": "you@yourcompany.com",
+        "subject": "=🔥 High-budget lead: {{ $('Clean & add reference').item.json.company || $('Clean & add reference').item.json.name }}",
+        "emailType": "text",
+        "message": "=New request {{ $('Clean & add reference').item.json.reference }}\n\nName: {{ $('Clean & add reference').item.json.name }}\nCompany: {{ $('Clean & add reference').item.json.company }}\nEmail: {{ $('Clean & add reference').item.json.email }}\nNeed: {{ $('Clean & add reference').item.json.need }}\nBudget: {{ $('Clean & add reference').item.json.budget }}\n\n{{ $('Clean & add reference').item.json.details }}",
+        "options": { "appendAttribution": false }
+      },
+      "id": "a1b2c3d4-0006-4000-8000-000000000006",
+      "name": "Alert owner",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [960, 400],
+      "webhookId": "7b3e9c0a-4f5d-4e0a-9b82-3c4d5e6f7081"
+    }
+  ],
+  "connections": {
+    "Quote form": {
+      "main": [[{ "node": "Clean & add reference", "type": "main", "index": 0 }]]
+    },
+    "Clean & add reference": {
+      "main": [[{ "node": "Add row to Leads sheet", "type": "main", "index": 0 }]]
+    },
+    "Add row to Leads sheet": {
+      "main": [[
+        { "node": "Confirmation to customer", "type": "main", "index": 0 },
+        { "node": "Budget > €500?", "type": "main", "index": 0 }
+      ]]
+    },
+    "Budget > €500?": {
+      "main": [
+        [{ "node": "Alert owner", "type": "main", "index": 0 }],
+        []
+      ]
+    }
+  },
+  "settings": { "executionOrder": "v1" },
+  "pinData": {}
+}

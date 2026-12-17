@@ -1,0 +1,424 @@
+﻿N° ticket;Date;Produit;Qté;Prix unitaire
+N10000;29/07/2026;Café en grains 1kg;2;18,90
+N10001;05/08/2026;Thé vert 100g;2;7,50
+N10002;23/07/2026;FILTRES PAPIER X100;1;3,90
+N10003;29/08/2026;Café en grains 1kg;2;18,90
+N10004;17/11/2026;Filtres papier x100;1;3,90
+N10005;02/07/2026;Mug céramique;2;12,00
+N10006;09/08/2026;Théière fonte;6;39,90
+N10007;24/07/2026;Filtres papier x100;1;3,90
+N10008;06/09/2026;Café en grains 1kg;2;18,90
+N10009;05/10/2026;Thé vert 100g;2;7,50
+N10010;01/10/2026;THÉIÈRE FONTE;2;39,90
+N10011;28/08/2026;Chocolat noir 70%;6;4,20
+N10012;26/07/2026;Filtres papier x100;1;3,90
+N10013;02/10/2026;Mug céramique;1;12,00
+N10014;07/09/2026;  thé vert 100g ;2;7,50
+N10015;01/09/2026;Mug céramique;1;12,00
+N10016;20/11/2026;Théière fonte;2;39,90
+N10017;15/07/2026;Théière fonte;3;39,90
+N10018;11/10/2026;Chocolat noir 70%;1;4,20
+N10019;23/11/2026;Coffret dégustation;1;29,00
+N10020;26/10/2026;Mug céramique;1;12,00
+N10021;21/11/2026;Chocolat noir 70%;2;4,20
+N10022;27/11/2026;Filtres papier x100;1;3,90
+N10023;05/08/2026;MOULIN À CAFÉ;1;54,00
+N10024;29/07/2026;Mug céramique;2;12,00
+N10025;17/10/2026;Thé vert 100g;1;7,50
+N10026;28/10/2026;Chocolat noir 70%;6;4,20
+N10027;03/07/2026;Thé vert 100g;2;7,50
+N10028;07/09/2026;Coffret dégustation;1;29,00
+N10029;25/10/2026;Café en grains 1kg;6;18,90
+N10030;06/09/2026;  mug céramique ;2;12,00
+N10031;15/09/2026;Théière fonte;1;39,90
+N10032;16/11/2026;Café en grains 1kg;2;18,90
+N10033;29/07/2026;Coffret dégustation;4;29,00
+N10034;17/09/2026;Théière fonte;1;39,90
+N10035;21/07/2026;Thé vert 100g;2;7,50
+N10036;14/11/2026;Mug céramique;1;12,00
+N10037;18/11/2026;Mug céramique;1;12,00
+N10038;17/10/2026;Théière fonte;4;39,90
+N10039;21/08/2026;Chocolat noir 70%;1;4,20
+N10040;04/10/2026;Moulin à café;4;54,00
+N10041;02/09/2026;THÉIÈRE FONTE;1;39,90
+N10042;19/11/2026;THÉIÈRE FONTE;2;39,90
+N10043;16/07/2026;THÉIÈRE FONTE;1;39,90
+N10044;23/09/2026;Thé vert 100g;2;7,50
+N10045;02/11/2026;Théière fonte;2;39,90
+N10046;24/11/2026;Moulin à café;1;54,00
+N10047;13/10/2026;Théière fonte;1;39,90
+N10048;29/09/2026;Filtres papier x100;1;3,90
+
+N10049;14/07/2026;Thé vert 100g;1;7,50
+N10050;28/07/2026;Théière fonte;1;39,90
+N10051;05/08/2026;Filtres papier x100;1;3,90
+N10052;20/07/2026;Moulin à café;3;54,00
+N10053;26/07/2026;Café en grains 1kg;2;18,90
+N10054;04/07/2026;Thé vert 100g;4;7,50
+N10055;12/08/2026;Filtres papier x100;1;3,90
+N10056;11/10/2026;CAFÉ EN GRAINS 1KG;1;18,90
+N10057;08/10/2026;Chocolat noir 70%;4;4,20
+N10058;12/09/2026;Filtres papier x100;2;3,90
+N10059;20/11/2026;Moulin à café;1;54,00
+N10060;15/07/2026;CAFÉ EN GRAINS 1KG;2;18,90
+N10061;27/11/2026;Moulin à café;2;54,00
+N10062;10/08/2026;CAFÉ EN GRAINS 1KG;6;18,90
+N10063;17/08/2026;Thé vert 100g;2;7,50
+N10064;30/08/2026;Filtres papier x100;1;3,90
+N10065;02/09/2026;Café en grains 1kg;2;18,90
+N10066;27/11/2026;Coffret dégustation;4;29,00
+N10067;19/09/2026;  théière fonte ;1;39,90
+N10068;15/09/2026;Moulin à café;1;54,00
+N10069;19/07/2026;Café en grains 1kg;1;18,90
+N10070;26/07/2026;Thé vert 100g;2;7,50
+N10071;03/08/2026;Coffret dégustation;4;29,00
+N10072;03/10/2026;Chocolat noir 70%;1;4,20
+N10073;16/09/2026;Café en grains 1kg;2;18,90
+N10074;27/07/2026;Mug céramique;1;12,00
+N10075;19/11/2026;Mug céramique;1;12,00
+N10076;26/09/2026;Théière fonte;2;39,90
+N10077;07/11/2026;Moulin à café;1;54,00
+N10078;14/07/2026;Thé vert 100g;2;7,50
+N10079;12/07/2026;  café en grains 1kg ;1;18,90
+N10080;06/09/2026;Mug céramique;2;12,00
+N10081;18/10/2026;Café en grains 1kg;1;18,90
+N10082;08/08/2026;Café en grains 1kg;3;18,90
+N10083;07/08/2026;Filtres papier x100;1;3,90
+N10084;11/07/2026;Coffret dégustation;1;29,00
+N10085;27/07/2026;Coffret dégustation;3;29,00
+N10086;13/10/2026;Mug céramique;4;12,00
+N10087;11/08/2026;MUG CÉRAMIQUE;4;12,00
+N10088;24/09/2026;Filtres papier x100;3;3,90
+N10089;02/09/2026;Chocolat noir 70%;1;4,20
+N10090;06/10/2026;Café en grains 1kg;3;18,90
+N10091;26/10/2026;Coffret dégustation;1;29,00
+N10092;28/08/2026;  théière fonte ;1;39,90
+N10093;23/09/2026;Chocolat noir 70%;3;4,20
+N10094;10/09/2026;Coffret dégustation;2;29,00
+N10095;15/11/2026;  coffret dégustation ;4;29,00
+N10096;05/09/2026;Mug céramique;2;12,00
+N10097;10/07/2026;Thé vert 100g;2;7,50
+N10098;19/09/2026;Filtres papier x100;2;3,90
+N10099;07/10/2026;Théière fonte;1;39,90
+N10100;01/07/2026;THÉIÈRE FONTE;1;39,90
+N10101;23/09/2026;  coffret dégustation ;2;29,00
+N10102;15/09/2026;Chocolat noir 70%;2;4,20
+N10103;14/09/2026;Mug céramique;1;12,00
+N10104;06/10/2026;Mug céramique;2;12,00
+N10105;18/11/2026;Café en grains 1kg;1;18,90
+N10106;26/11/2026;Coffret dégustation;1;29,00
+N10107;24/08/2026;Moulin à café;3;54,00
+N10108;13/08/2026;Thé vert 100g;1;7,50
+N10109;24/09/2026;Thé vert 100g;3;7,50
+N10110;18/09/2026;  théière fonte ;3;39,90
+N10111;12/07/2026;Théière fonte;6;39,90
+N10112;19/07/2026;Moulin à café;1;54,00
+N10113;19/08/2026;Filtres papier x100;1;3,90
+N10114;02/07/2026;Thé vert 100g;3;7,50
+N10115;10/11/2026;Moulin à café;1;54,00
+N10116;01/08/2026;Moulin à café;1;54,00
+N10117;13/11/2026;Coffret dégustation;6;29,00
+;TOTAL;;;
+N10118;07/11/2026;Filtres papier x100;3;3,90
+N10119;10/08/2026;Moulin à café;1;54,00
+N10120;09/09/2026;Moulin à café;2;54,00
+N10121;20/07/2026;Chocolat noir 70%;1;4,20
+N10122;16/11/2026;Thé vert 100g;1;7,50
+N10123;09/08/2026;Théière fonte;1;39,90
+N10124;16/11/2026;Moulin à café;1;54,00
+N10125;16/10/2026;Filtres papier x100;4;3,90
+N10126;06/07/2026;Filtres papier x100;1;3,90
+N10127;15/09/2026;Filtres papier x100;3;3,90
+N10128;16/10/2026;Théière fonte;1;39,90
+N10129;02/11/2026;Café en grains 1kg;1;18,90
+N10130;12/10/2026;Mug céramique;3;12,00
+N10131;14/11/2026;Café en grains 1kg;4;18,90
+N10132;07/07/2026;  thé vert 100g ;2;7,50
+N10133;27/10/2026;Mug céramique;1;12,00
+N10134;24/08/2026;Moulin à café;1;54,00
+N10135;06/10/2026;Chocolat noir 70%;3;4,20
+N10136;03/09/2026;Thé vert 100g;1;7,50
+N10137;14/07/2026;COFFRET DÉGUSTATION;1;29,00
+N10138;11/07/2026;  café en grains 1kg ;4;18,90
+N10139;06/07/2026;Mug céramique;1;12,00
+N10140;30/07/2026;Théière fonte;1;39,90
+N10141;03/10/2026;Mug céramique;2;12,00
+N10142;30/07/2026;  mug céramique ;6;12,00
+N10143;07/07/2026;Chocolat noir 70%;2;4,20
+N10144;05/10/2026;  filtres papier x100 ;4;3,90
+N10145;29/11/2026;Théière fonte;1;39,90
+N10146;31/07/2026;Café en grains 1kg;1;18,90
+N10147;03/10/2026;Thé vert 100g;2;7,50
+N10148;16/10/2026;Moulin à café;1;54,00
+N10149;26/10/2026;Mug céramique;1;12,00
+N10150;08/09/2026;Moulin à café;1;54,00
+N10151;29/11/2026;Chocolat noir 70%;1;4,20
+N10152;23/07/2026;Chocolat noir 70%;4;4,20
+N10153;27/10/2026;Filtres papier x100;1;3,90
+N10154;22/09/2026;Mug céramique;1;12,00
+N10155;05/09/2026;Coffret dégustation;1;29,00
+N10156;09/09/2026;  café en grains 1kg ;2;18,90
+N10157;31/08/2026;Filtres papier x100;1;3,90
+N10158;30/10/2026;MOULIN À CAFÉ;1;54,00
+N10159;14/09/2026;Théière fonte;1;39,90
+N10160;26/11/2026;Coffret dégustation;1;29,00
+N10161;17/10/2026;Coffret dégustation;1;29,00
+N10162;17/09/2026;Chocolat noir 70%;1;4,20
+N10163;19/09/2026;Thé vert 100g;2;7,50
+N10164;17/08/2026;Théière fonte;1;39,90
+N10165;28/11/2026;Chocolat noir 70%;6;4,20
+N10166;14/09/2026;Théière fonte;1;39,90
+N10167;14/11/2026;Mug céramique;1;12,00
+N10168;19/11/2026;  chocolat noir 70% ;2;4,20
+N10169;03/11/2026;Thé vert 100g;4;7,50
+N10170;29/10/2026;  moulin à café ;1;54,00
+N10171;14/07/2026;Chocolat noir 70%;4;4,20
+N10172;17/07/2026;Filtres papier x100;1;3,90
+N10173;14/07/2026;Mug céramique;1;12,00
+N10174;16/09/2026;  thé vert 100g ;6;7,50
+N10175;15/10/2026;Théière fonte;3;39,90
+N10176;22/10/2026;Chocolat noir 70%;3;4,20
+N10177;17/09/2026;Café en grains 1kg;2;18,90
+N10178;23/08/2026;THÉIÈRE FONTE;1;39,90
+N10179;31/08/2026;  mug céramique ;2;12,00
+N10180;13/10/2026;Moulin à café;2;54,00
+N10181;09/07/2026;Théière fonte;1;39,90
+N10182;25/10/2026;Thé vert 100g;2;7,50
+N10183;28/11/2026;Théière fonte;1;39,90
+N10184;08/08/2026;CHOCOLAT NOIR 70%;3;4,20
+N10185;12/08/2026;Chocolat noir 70%;2;4,20
+N10186;12/09/2026;Moulin à café;1;54,00
+N10187;12/10/2026;Chocolat noir 70%;2;4,20
+N10188;21/07/2026;Café en grains 1kg;4;18,90
+N10189;03/09/2026;Café en grains 1kg;1;18,90
+N10190;25/11/2026;Café en grains 1kg;6;18,90
+N10191;07/09/2026;  café en grains 1kg ;3;18,90
+N10192;10/11/2026;  moulin à café ;4;54,00
+N10193;27/11/2026;Filtres papier x100;2;3,90
+N10194;24/07/2026;Moulin à café;1;54,00
+N10195;27/07/2026;Mug céramique;1;12,00
+N10196;12/09/2026;Filtres papier x100;3;3,90
+N10197;25/10/2026;Thé vert 100g;1;7,50
+N10198;12/10/2026;Café en grains 1kg;2;18,90
+N10199;14/10/2026;Café en grains 1kg;1;18,90
+N10200;05/11/2026;Moulin à café;3;54,00
+N10201;18/11/2026;Mug céramique;4;12,00
+N10202;02/11/2026;Thé vert 100g;1;7,50
+N10203;31/08/2026;MUG CÉRAMIQUE;1;12,00
+N10204;13/10/2026;Thé vert 100g;1;7,50
+N10205;30/07/2026;Moulin à café;4;54,00
+N10206;09/08/2026;Moulin à café;4;54,00
+N10207;08/09/2026;Filtres papier x100;3;3,90
+N10208;01/09/2026;Moulin à café;2;54,00
+N10209;08/11/2026;Mug céramique;3;12,00
+N10210;15/10/2026;Coffret dégustation;4;29,00
+N10211;01/07/2026;Chocolat noir 70%;2;4,20
+N10212;26/11/2026;Moulin à café;3;54,00
+N10213;01/11/2026;Coffret dégustation;1;29,00
+N10214;05/10/2026;Moulin à café;4;54,00
+N10215;31/08/2026;Filtres papier x100;1;3,90
+N10216;12/07/2026;Coffret dégustation;2;29,00
+N10217;06/10/2026;Filtres papier x100;6;3,90
+N10218;08/08/2026;  moulin à café ;6;54,00
+N10219;29/11/2026;Coffret dégustation;3;29,00
+N10220;21/10/2026;Thé vert 100g;2;7,50
+N10221;06/08/2026;Filtres papier x100;4;3,90
+N10222;20/07/2026;Moulin à café;3;54,00
+N10223;10/10/2026;Thé vert 100g;3;7,50
+N10224;14/11/2026;Filtres papier x100;6;3,90
+N10225;02/11/2026;Café en grains 1kg;2;18,90
+N10226;12/09/2026;Théière fonte;2;39,90
+N10227;26/07/2026;Thé vert 100g;1;7,50
+N10228;08/07/2026;CAFÉ EN GRAINS 1KG;1;18,90
+N10229;30/09/2026;Coffret dégustation;1;29,00
+N10230;14/10/2026;MUG CÉRAMIQUE;1;12,00
+N10231;06/10/2026;Théière fonte;1;39,90
+N10232;29/08/2026;Moulin à café;2;54,00
+N10233;03/07/2026;Moulin à café;4;54,00
+N10234;10/08/2026;Thé vert 100g;1;7,50
+N10235;28/11/2026;Chocolat noir 70%;2;4,20
+N10236;03/09/2026;  moulin à café ;3;54,00
+N10237;07/10/2026;Moulin à café;1;54,00
+N10238;30/09/2026;Chocolat noir 70%;6;4,20
+N10239;10/10/2026;Chocolat noir 70%;1;4,20
+N10240;13/07/2026;Moulin à café;3;54,00
+N10241;28/08/2026;  coffret dégustation ;1;29,00
+N10242;03/09/2026;Mug céramique;2;12,00
+N10243;11/07/2026;CHOCOLAT NOIR 70%;3;4,20
+N10244;02/10/2026;Mug céramique;1;12,00
+N10245;15/10/2026;Mug céramique;1;12,00
+N10246;02/10/2026;Chocolat noir 70%;3;4,20
+N10247;01/11/2026;Chocolat noir 70%;2;4,20
+N10248;30/07/2026;  moulin à café ;6;54,00
+N10249;27/08/2026;Filtres papier x100;6;3,90
+N10250;02/10/2026;THÉ VERT 100G;3;7,50
+N10251;15/11/2026;Thé vert 100g;1;7,50
+N10252;06/09/2026;Filtres papier x100;3;3,90
+N10253;28/07/2026;Théière fonte;1;39,90
+N10254;21/11/2026;Coffret dégustation;4;29,00
+N10255;17/07/2026;Moulin à café;4;54,00
+N10256;13/10/2026;Thé vert 100g;1;7,50
+N10257;16/09/2026;Moulin à café;1;54,00
+N10258;15/11/2026;Mug céramique;1;12,00
+N10259;16/11/2026;Filtres papier x100;2;3,90
+N10260;15/10/2026;Thé vert 100g;3;7,50
+N10261;10/09/2026;Café en grains 1kg;2;18,90
+N10262;22/10/2026;THÉIÈRE FONTE;3;39,90
+N10263;03/10/2026;Coffret dégustation;1;29,00
+N10264;01/08/2026;Moulin à café;1;54,00
+N10265;30/11/2026;Café en grains 1kg;1;18,90
+N10266;02/08/2026;Théière fonte;1;39,90
+N10267;23/08/2026;Théière fonte;3;39,90
+N10268;07/08/2026;Café en grains 1kg;1;18,90
+N10269;03/08/2026;  chocolat noir 70% ;3;4,20
+N10270;07/07/2026;Mug céramique;1;12,00
+N10271;30/08/2026;Coffret dégustation;1;29,00
+N10272;02/08/2026;Filtres papier x100;2;3,90
+N10273;30/10/2026;Moulin à café;3;54,00
+N10274;28/07/2026;Moulin à café;2;54,00
+N10275;12/07/2026;Chocolat noir 70%;1;4,20
+N10276;16/07/2026;Moulin à café;3;54,00
+N10277;28/07/2026;Moulin à café;2;54,00
+N10278;21/07/2026;COFFRET DÉGUSTATION;2;29,00
+N10279;09/09/2026;Coffret dégustation;1;29,00
+N10280;14/09/2026;Moulin à café;2;54,00
+N10281;30/07/2026;Théière fonte;1;39,90
+N10282;14/10/2026;Coffret dégustation;3;29,00
+N10283;25/07/2026;Coffret dégustation;1;29,00
+N10284;04/10/2026;Mug céramique;2;12,00
+N10285;24/07/2026;THÉ VERT 100G;1;7,50
+N10286;04/10/2026;Mug céramique;2;12,00
+N10287;21/11/2026;Coffret dégustation;2;29,00
+N10288;17/10/2026;Café en grains 1kg;6;18,90
+N10289;29/09/2026;Thé vert 100g;2;7,50
+N10290;01/11/2026;Théière fonte;3;39,90
+N10291;20/11/2026;Coffret dégustation;1;29,00
+N10292;27/08/2026;Filtres papier x100;3;3,90
+N10293;20/11/2026;Café en grains 1kg;2;18,90
+N10294;07/09/2026;Café en grains 1kg;1;18,90
+N10295;18/09/2026;  coffret dégustation ;1;29,00
+N10296;06/08/2026;Filtres papier x100;1;3,90
+N10297;08/07/2026;Thé vert 100g;2;7,50
+N10298;16/10/2026;Moulin à café;1;54,00
+N10299;22/09/2026;  thé vert 100g ;4;7,50
+N10300;13/07/2026;Thé vert 100g;1;7,50
+N10301;02/11/2026;Moulin à café;1;54,00
+N10302;09/11/2026;  thé vert 100g ;1;7,50
+N10303;29/11/2026;Moulin à café;2;54,00
+N10304;26/08/2026;FILTRES PAPIER X100;6;3,90
+N10305;22/08/2026;Chocolat noir 70%;4;4,20
+N10306;04/09/2026;CHOCOLAT NOIR 70%;1;4,20
+N10307;19/10/2026;Mug céramique;1;12,00
+N10308;28/08/2026;Coffret dégustation;1;29,00
+N10309;11/07/2026;Filtres papier x100;1;3,90
+N10310;19/09/2026;Filtres papier x100;2;3,90
+N10311;15/10/2026;CHOCOLAT NOIR 70%;1;4,20
+N10312;22/09/2026;Mug céramique;3;12,00
+N10313;01/10/2026;  thé vert 100g ;1;7,50
+N10314;20/10/2026;Filtres papier x100;2;3,90
+N10315;18/09/2026;Coffret dégustation;1;29,00
+N10316;20/07/2026;  thé vert 100g ;2;7,50
+N10317;28/09/2026;Coffret dégustation;2;29,00
+N10318;07/08/2026;Théière fonte;1;39,90
+N10319;14/08/2026;Mug céramique;3;12,00
+N10320;15/08/2026;Moulin à café;1;54,00
+N10321;26/11/2026;Moulin à café;2;54,00
+N10322;21/09/2026;COFFRET DÉGUSTATION;1;29,00
+N10323;22/10/2026;Chocolat noir 70%;3;4,20
+N10324;29/09/2026;Thé vert 100g;1;7,50
+N10325;15/07/2026;COFFRET DÉGUSTATION;3;29,00
+N10326;24/07/2026;Filtres papier x100;1;3,90
+N10327;11/07/2026;Moulin à café;4;54,00
+N10328;18/08/2026;Coffret dégustation;2;29,00
+N10329;16/07/2026;Moulin à café;1;54,00
+N10330;26/09/2026;  thé vert 100g ;2;7,50
+N10331;02/09/2026;Moulin à café;6;54,00
+N10332;10/08/2026;Coffret dégustation;1;29,00
+N10333;13/10/2026;COFFRET DÉGUSTATION;2;29,00
+N10334;24/09/2026;Thé vert 100g;1;7,50
+N10335;07/10/2026;Chocolat noir 70%;1;4,20
+N10336;08/08/2026;Coffret dégustation;1;29,00
+N10337;28/09/2026;Chocolat noir 70%;6;4,20
+N10338;09/10/2026;Mug céramique;2;12,00
+N10339;18/09/2026;Filtres papier x100;2;3,90
+N10340;02/08/2026;Thé vert 100g;2;7,50
+N10341;01/10/2026;  café en grains 1kg ;1;18,90
+N10342;24/08/2026;Coffret dégustation;4;29,00
+N10343;27/08/2026;Mug céramique;1;12,00
+N10344;26/07/2026;Café en grains 1kg;2;18,90
+N10345;03/08/2026;  filtres papier x100 ;1;3,90
+N10346;12/08/2026;Moulin à café;1;54,00
+N10347;30/08/2026;Moulin à café;2;54,00
+N10348;23/10/2026;Théière fonte;2;39,90
+N10349;29/10/2026;Théière fonte;1;39,90
+N10350;21/10/2026;Moulin à café;3;54,00
+N10351;06/11/2026;Filtres papier x100;6;3,90
+N10352;05/08/2026;Chocolat noir 70%;1;4,20
+N10353;04/10/2026;Thé vert 100g;2;7,50
+N10354;01/08/2026;  chocolat noir 70% ;1;4,20
+N10355;24/10/2026;MUG CÉRAMIQUE;3;12,00
+N10356;26/08/2026;Moulin à café;4;54,00
+N10357;15/10/2026;Café en grains 1kg;1;18,90
+N10358;07/10/2026;THÉ VERT 100G;1;7,50
+N10359;26/07/2026;  coffret dégustation ;3;29,00
+N10360;12/09/2026;  moulin à café ;2;54,00
+N10361;29/10/2026;Moulin à café;2;54,00
+N10362;05/07/2026;  chocolat noir 70% ;1;4,20
+N10363;13/11/2026;Filtres papier x100;1;3,90
+N10364;16/09/2026;Thé vert 100g;1;7,50
+N10365;26/10/2026;Thé vert 100g;1;7,50
+N10366;30/11/2026;Café en grains 1kg;2;18,90
+N10367;06/08/2026;Chocolat noir 70%;1;4,20
+N10368;31/08/2026;Filtres papier x100;1;3,90
+N10369;12/11/2026;Coffret dégustation;1;29,00
+N10370;07/11/2026;Café en grains 1kg;1;18,90
+N10371;08/10/2026;COFFRET DÉGUSTATION;1;29,00
+N10372;18/07/2026;Coffret dégustation;1;29,00
+N10373;27/07/2026;Coffret dégustation;1;29,00
+N10374;25/09/2026;Mug céramique;3;12,00
+N10375;31/10/2026;MUG CÉRAMIQUE;3;12,00
+N10376;26/10/2026;CAFÉ EN GRAINS 1KG;1;18,90
+N10377;21/08/2026;Café en grains 1kg;1;18,90
+N10378;10/10/2026;Moulin à café;1;54,00
+N10379;18/08/2026;Chocolat noir 70%;1;4,20
+N10380;23/09/2026;Chocolat noir 70%;1;4,20
+N10381;11/10/2026;Moulin à café;4;54,00
+N10382;17/08/2026;Moulin à café;2;54,00
+N10383;10/11/2026;Chocolat noir 70%;3;4,20
+N10384;21/07/2026;Filtres papier x100;2;3,90
+N10385;17/11/2026;CHOCOLAT NOIR 70%;1;4,20
+N10386;14/09/2026;Chocolat noir 70%;1;4,20
+N10387;12/08/2026;MOULIN À CAFÉ;1;54,00
+N10388;29/09/2026;Filtres papier x100;1;3,90
+N10389;15/07/2026;Thé vert 100g;2;7,50
+N10390;09/11/2026;  mug céramique ;6;12,00
+N10391;21/10/2026;Café en grains 1kg;1;18,90
+N10392;02/10/2026;Coffret dégustation;1;29,00
+N10393;09/08/2026;Moulin à café;4;54,00
+N10394;20/07/2026;Mug céramique;2;12,00
+N10395;10/09/2026;THÉIÈRE FONTE;6;39,90
+N10396;17/08/2026;Moulin à café;2;54,00
+N10397;31/07/2026;Chocolat noir 70%;3;4,20
+N10398;24/08/2026;Chocolat noir 70%;2;4,20
+N10399;21/08/2026;THÉ VERT 100G;1;7,50
+N10400;14/08/2026;Moulin à café;6;54,00
+N10401;20/09/2026;Coffret dégustation;2;29,00
+N10402;13/09/2026;Chocolat noir 70%;3;4,20
+N10403;14/08/2026;  coffret dégustation ;2;29,00
+N10404;21/08/2026;Mug céramique;1;12,00
+N10405;01/10/2026;Coffret dégustation;1;29,00
+N10406;03/08/2026;Thé vert 100g;1;7,50
+N10407;31/10/2026;Filtres papier x100;3;3,90
+N10408;19/07/2026;Mug céramique;6;12,00
+N10409;24/10/2026;Moulin à café;2;54,00
+N10410;19/11/2026;  mug céramique ;3;12,00
+N10411;06/11/2026;Café en grains 1kg;3;18,90
+N10412;16/09/2026;Mug céramique;1;12,00
+N10413;27/08/2026;Coffret dégustation;4;29,00
+N10414;11/09/2026;Thé vert 100g;1;7,50
+N10415;19/11/2026;Chocolat noir 70%;1;4,20
+N10416;14/11/2026;  thé vert 100g ;2;7,50
+N10417;26/11/2026;Mug céramique;1;12,00
+N10418;25/09/2026;CAFÉ EN GRAINS 1KG;3;18,90
+N10419;12/07/2026;Chocolat noir 70%;2;4,20
+N10009;05/10/2026;Thé vert 100g;2;7,50

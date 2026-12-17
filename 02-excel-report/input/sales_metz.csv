@@ -1,0 +1,387 @@
+order_id,date,product,quantity,unit_price
+M10000,2026-10-15,Café en grains 1kg,1,18.90
+M10001,2026-09-13,Chocolat noir 70%,1,4.20
+M10002,2026-10-12,Chocolat noir 70%,1,4.20
+M10003,2026-08-10,Moulin à café,1,54.00
+M10004,2026-09-26,Mug céramique,1,12.00
+M10005,2026-09-27,Filtres papier x100,1,3.90
+M10006,2026-11-21,Thé vert 100g,1,7.50
+M10007,2026-09-07,MOULIN À CAFÉ,1,54.00
+M10008,2026-09-13,Filtres papier x100,3,3.90
+M10009,2026-08-10,Coffret dégustation,4,29.00
+M10010,2026-08-18,Mug céramique,1,12.00
+M10011,2026-11-05,CHOCOLAT NOIR 70%,1,4.20
+M10012,2026-10-09,Moulin à café,6,54.00
+M10013,2026-09-29,Café en grains 1kg,1,18.90
+M10014,2026-10-29,Chocolat noir 70%,2,4.20
+M10015,2026-10-19,Mug céramique,4,12.00
+M10016,2026-10-12,COFFRET DÉGUSTATION,1,29.00
+M10017,2026-11-21,Théière fonte,1,39.90
+M10018,2026-10-07,Moulin à café,3,54.00
+M10019,2026-07-31,Mug céramique,6,12.00
+M10020,2026-09-25,  coffret dégustation ,3,29.00
+M10021,2026-11-08,FILTRES PAPIER X100,2,3.90
+M10022,2026-08-05,Coffret dégustation,3,29.00
+M10023,2026-08-08,Mug céramique,1,12.00
+M10024,2026-08-11,Filtres papier x100,6,3.90
+M10025,2026-09-15,Coffret dégustation,2,29.00
+M10026,2026-11-03,CHOCOLAT NOIR 70%,1,4.20
+M10027,2026-09-23,Thé vert 100g,6,7.50
+M10028,2026-07-07,Moulin à café,1,54.00
+M10029,2026-11-26,Théière fonte,2,39.90
+M10030,2026-08-13,Filtres papier x100,1,3.90
+M10031,2026-07-09,Thé vert 100g,1,7.50
+M10032,2026-10-16,Mug céramique,1,12.00
+M10033,2026-11-06,Moulin à café,4,54.00
+M10034,2026-07-16,Mug céramique,2,12.00
+M10035,2026-10-31,  filtres papier x100 ,1,3.90
+M10036,2026-11-14,Coffret dégustation,2,29.00
+M10037,2026-09-06,Moulin à café,1,54.00
+M10038,2026-11-20,Chocolat noir 70%,1,4.20
+M10039,2026-09-15,Chocolat noir 70%,2,4.20
+M10040,2026-11-03,Coffret dégustation,1,29.00
+M10041,2026-09-09,Chocolat noir 70%,1,4.20
+M10042,2026-10-06,Filtres papier x100,3,3.90
+M10043,2026-08-07,Chocolat noir 70%,1,4.20
+M10044,2026-07-21,Coffret dégustation,4,29.00
+M10045,2026-10-31,Théière fonte,1,39.90
+M10046,2026-11-21,Chocolat noir 70%,1,4.20
+M10047,2026-11-28,Théière fonte,1,39.90
+M10048,2026-11-13,THÉIÈRE FONTE,2,39.90
+M10049,2026-10-14,  coffret dégustation ,2,29.00
+M10050,2026-08-05,Café en grains 1kg,6,18.90
+M10051,2026-08-10,Filtres papier x100,2,3.90
+M10052,2026-10-30,Moulin à café,2,54.00
+M10053,2026-09-12,COFFRET DÉGUSTATION,1,29.00
+M10054,2026-07-23,Théière fonte,2,39.90
+M10055,2026-07-10,Mug céramique,1,12.00
+M10056,2026-07-10,  filtres papier x100 ,3,3.90
+M10057,2026-09-13,Café en grains 1kg,1,18.90
+M10058,2026-07-28,Coffret dégustation,1,29.00
+M10059,2026-11-17,  moulin à café ,4,54.00
+M10060,2026-11-07,Moulin à café,1,54.00
+M10061,2026-09-23,Mug céramique,2,12.00
+M10062,2026-08-17,Café en grains 1kg,2,18.90
+M10063,2026-11-23,Théière fonte,1,39.90
+M10064,2026-10-12,FILTRES PAPIER X100,2,3.90
+M10065,2026-07-25,Mug céramique,6,12.00
+M10066,2026-09-02,Café en grains 1kg,1,18.90
+M10067,2026-09-07,Coffret dégustation,1,29.00
+M10068,2026-07-03,Chocolat noir 70%,2,4.20
+M10069,2026-07-16,  thé vert 100g ,1,7.50
+M10070,2026-11-06,Chocolat noir 70%,2,4.20
+M10071,2026-09-14,Coffret dégustation,2,29.00
+M10072,2026-08-04,Moulin à café,1,54.00
+M10073,2026-10-04,Filtres papier x100,2,3.90
+M10074,2026-11-15,Théière fonte,3,39.90
+M10075,2026-11-30,Thé vert 100g,2,7.50
+M10076,2026-10-01,  thé vert 100g ,,7.50
+M10077,2026-11-18,  théière fonte ,2,39.90
+M10078,2026-09-22,Moulin à café,1,54.00
+M10079,2026-11-27,Moulin à café,1,54.00
+M10080,2026-07-15,Moulin à café,1,54.00
+M10081,2026-11-22,Café en grains 1kg,2,18.90
+M10082,2026-09-17,Café en grains 1kg,1,18.90
+M10083,2026-08-25,Thé vert 100g,1,7.50
+M10084,2026-07-17,CAFÉ EN GRAINS 1KG,4,18.90
+M10085,2026-10-29,  café en grains 1kg ,1,18.90
+M10086,2026-08-04,Filtres papier x100,1,3.90
+M10087,2026-10-23,Filtres papier x100,1,3.90
+M10088,2026-11-16,Mug céramique,2,12.00
+M10089,2026-08-15,Filtres papier x100,2,3.90
+M10090,2026-08-27,Café en grains 1kg,3,18.90
+M10091,2026-10-27,Filtres papier x100,2,3.90
+M10092,2026-09-02,Moulin à café,1,54.00
+M10093,2026-07-29,Café en grains 1kg,3,18.90
+M10094,2026-07-05,  théière fonte ,1,39.90
+M10095,2026-07-09,Moulin à café,2,54.00
+M10096,2026-07-13,Théière fonte,2,39.90
+M10097,2026-08-29,Théière fonte,3,39.90
+M10098,2026-08-05,Chocolat noir 70%,1,4.20
+M10099,2026-11-25,Coffret dégustation,2,29.00
+M10100,2026-09-21,  théière fonte ,1,39.90
+M10101,2026-11-11,Théière fonte,1,39.90
+M10102,2026-11-20,Mug céramique,2,12.00
+M10103,2026-11-04,Café en grains 1kg,6,18.90
+M10104,2026-10-06,Coffret dégustation,2,29.00
+M10105,2026-09-15,Filtres papier x100,1,3.90
+M10106,2026-08-31,Théière fonte,1,39.90
+M10107,2026-10-27,Café en grains 1kg,2,18.90
+M10108,2026-11-20,Mug céramique,1,12.00
+M10109,2026-09-23,Thé vert 100g,4,7.50
+M10110,2026-07-24,Théière fonte,1,39.90
+M10111,2026-07-11,Thé vert 100g,1,7.50
+M10112,2026-11-21,Théière fonte,1,39.90
+M10113,2026-09-24,CHOCOLAT NOIR 70%,6,4.20
+M10114,2026-08-18,Thé vert 100g,2,7.50
+M10115,2026-09-01,Théière fonte,1,39.90
+M10116,2026-09-21,Chocolat noir 70%,1,4.20
+M10117,2026-09-30,Chocolat noir 70%,1,4.20
+M10118,2026-11-05,Moulin à café,1,54.00
+M10119,2026-10-29,Coffret dégustation,4,29.00
+M10120,2026-10-14,Café en grains 1kg,2,18.90
+M10121,2026-08-07,Café en grains 1kg,1,18.90
+M10122,2026-11-26,  filtres papier x100 ,1,3.90
+M10123,2026-08-28,Filtres papier x100,2,3.90
+M10124,2026-11-18,Coffret dégustation,1,29.00
+M10125,2026-11-03,Moulin à café,1,54.00
+M10126,2026-08-13,Mug céramique,2,12.00
+M10127,2026-11-16,Café en grains 1kg,2,18.90
+M10128,2026-07-20,Café en grains 1kg,3,18.90
+M10129,2026-08-29,THÉ VERT 100G,2,7.50
+M10130,2026-11-07,Moulin à café,1,54.00
+M10131,2026-11-01,Moulin à café,1,54.00
+M10132,2026-10-14,Café en grains 1kg,1,18.90
+M10133,2026-11-15,Chocolat noir 70%,1,4.20
+M10134,2026-10-19,MUG CÉRAMIQUE,1,12.00
+M10135,2026-08-08,Théière fonte,1,39.90
+M10136,2026-09-29,CHOCOLAT NOIR 70%,3,4.20
+M10137,2026-10-12,Moulin à café,2,54.00
+M10138,2026-08-27,Chocolat noir 70%,2,4.20
+M10139,2026-07-09,Thé vert 100g,1,7.50
+M10140,2026-10-30,Café en grains 1kg,2,18.90
+M10141,2026-07-22,Moulin à café,3,54.00
+M10142,2026-09-23,Thé vert 100g,4,7.50
+M10143,2026-08-28,Théière fonte,4,39.90
+M10144,2026-11-23,Moulin à café,1,54.00
+M10145,2026-09-10,Café en grains 1kg,1,18.90
+M10146,2026-07-05,Théière fonte,2,39.90
+M10147,2026-10-10,Thé vert 100g,1,7.50
+M10148,2026-11-23,Filtres papier x100,2,3.90
+M10149,2026-10-07,Mug céramique,3,12.00
+M10150,2026-07-21,Coffret dégustation,1,29.00
+M10151,2026-07-20,Coffret dégustation,2,29.00
+M10152,2026-11-30,Filtres papier x100,6,3.90
+M10153,2026-09-08,Moulin à café,1,54.00
+M10154,2026-10-05,Filtres papier x100,1,3.90
+M10155,2026-10-06,Thé vert 100g,3,7.50
+M10156,2026-09-02,  thé vert 100g ,1,7.50
+M10157,2026-08-09,  filtres papier x100 ,1,3.90
+M10158,2026-07-02,Chocolat noir 70%,1,4.20
+M10159,2026-07-27,Mug céramique,1,12.00
+M10160,2026-11-20,FILTRES PAPIER X100,1,3.90
+M10161,2026-11-19,Thé vert 100g,2,7.50
+M10162,2026-10-07,Café en grains 1kg,1,18.90
+M10163,2026-07-22,  théière fonte ,2,39.90
+M10164,2026-10-06,Mug céramique,1,12.00
+M10165,2026-11-04,Mug céramique,1,12.00
+M10166,2026-10-16,CHOCOLAT NOIR 70%,1,4.20
+M10167,2026-09-03,Théière fonte,2,39.90
+M10168,2026-08-20,Moulin à café,1,54.00
+M10169,2026-10-10,Coffret dégustation,3,29.00
+M10170,2026-09-23,Moulin à café,1,54.00
+M10171,2026-11-30,Mug céramique,1,12.00
+M10172,2026-08-21,Moulin à café,1,54.00
+M10173,2026-09-20,Chocolat noir 70%,2,4.20
+M10174,2026-11-25,Théière fonte,1,39.90
+M10175,2026-10-09,Coffret dégustation,1,29.00
+M10176,2026-11-29,Mug céramique,2,12.00
+M10177,2026-10-27,Théière fonte,1,39.90
+M10178,2026-07-18,  filtres papier x100 ,2,3.90
+M10179,2026-09-16,  théière fonte ,1,39.90
+M10180,2026-10-17,Filtres papier x100,1,3.90
+M10181,2026-10-31,Filtres papier x100,2,3.90
+M10182,2026-10-16,Café en grains 1kg,3,18.90
+M10183,2026-11-15,Thé vert 100g,1,7.50
+M10184,2026-09-29,MUG CÉRAMIQUE,2,12.00
+M10185,2026-10-11,Coffret dégustation,6,29.00
+M10186,2026-07-03,Thé vert 100g,1,7.50
+M10187,2026-11-10,Théière fonte,1,39.90
+M10188,2026-11-28,MUG CÉRAMIQUE,1,12.00
+M10189,2026-07-27,Chocolat noir 70%,1,4.20
+M10190,2026-07-30,Mug céramique,1,12.00
+M10191,2026-08-22,MOULIN À CAFÉ,1,54.00
+M10192,2026-10-24,COFFRET DÉGUSTATION,1,29.00
+M10193,2026-07-30,Café en grains 1kg,3,18.90
+M10194,2026-08-12,Théière fonte,2,39.90
+M10195,2026-09-23,Filtres papier x100,6,3.90
+M10196,2026-10-12,Mug céramique,1,12.00
+M10197,2026-10-10,Café en grains 1kg,2,18.90
+M10198,2026-10-24,Filtres papier x100,1,3.90
+M10199,2026-08-22,Chocolat noir 70%,3,4.20
+M10200,2026-07-17,Thé vert 100g,3,7.50
+M10201,2026-10-02,  coffret dégustation ,1,29.00
+M10202,2026-11-03,Coffret dégustation,2,29.00
+M10203,2026-11-28,Thé vert 100g,1,7.50
+M10204,2026-08-14,Chocolat noir 70%,4,4.20
+M10205,2026-08-04,Coffret dégustation,1,29.00
+M10206,2026-08-16,Coffret dégustation,2,29.00
+M10207,2026-10-16,Mug céramique,2,12.00
+M10208,2026-11-02,Mug céramique,2,12.00
+M10209,2026-08-05,Mug céramique,1,12.00
+M10210,2026-07-14,Coffret dégustation,6,29.00
+M10211,2026-08-19,Filtres papier x100,6,3.90
+M10212,2026-11-04,Filtres papier x100,2,3.90
+M10213,2026-10-22,Moulin à café,1,54.00
+M10214,2026-08-26,Chocolat noir 70%,1,4.20
+M10215,2026-09-12,Mug céramique,3,12.00
+M10216,2026-11-04,Thé vert 100g,2,7.50
+M10217,2026-11-17,Coffret dégustation,2,29.00
+M10218,2026-10-21,  théière fonte ,6,39.90
+M10219,2026-09-02,CHOCOLAT NOIR 70%,4,4.20
+M10220,2026-09-06,COFFRET DÉGUSTATION,3,29.00
+M10221,2026-07-31,Théière fonte,1,39.90
+M10222,2026-09-28,  filtres papier x100 ,1,3.90
+M10223,2026-08-22,Théière fonte,3,39.90
+M10224,2026-11-14,  chocolat noir 70% ,2,4.20
+M10225,2026-09-13,Chocolat noir 70%,2,4.20
+M10226,2026-11-09,Thé vert 100g,1,7.50
+M10227,2026-10-14,Café en grains 1kg,6,18.90
+M10228,2026-08-02,Mug céramique,1,12.00
+M10229,2026-09-02,Filtres papier x100,1,3.90
+M10230,2026-09-07,FILTRES PAPIER X100,1,3.90
+M10231,2026-07-24,Filtres papier x100,2,3.90
+M10232,2026-10-03,Moulin à café,6,54.00
+M10233,2026-07-01,Thé vert 100g,2,7.50
+M10234,2026-09-30,Thé vert 100g,3,7.50
+M10235,2026-10-18,Théière fonte,1,39.90
+M10236,2026-09-11,  coffret dégustation ,2,29.00
+M10237,2026-11-02,Coffret dégustation,4,29.00
+M10238,2026-07-12,Thé vert 100g,2,7.50
+M10239,2026-07-05,  thé vert 100g ,4,7.50
+M10240,2026-10-25,Café en grains 1kg,6,18.90
+M10241,2026-08-03,Chocolat noir 70%,1,4.20
+M10242,2026-09-09,Thé vert 100g,2,7.50
+M10243,2026-10-04,Mug céramique,1,12.00
+M10244,2026-08-29,Filtres papier x100,2,3.90
+M10245,2026-07-01,  théière fonte ,1,39.90
+M10246,2026-08-27,Moulin à café,1,54.00
+M10247,2026-07-31,Filtres papier x100,2,3.90
+M10248,2026-08-28,Filtres papier x100,1,3.90
+M10249,2026-07-27,Coffret dégustation,1,29.00
+M10250,2026-10-06,Mug céramique,2,12.00
+M10251,2026-07-18,  café en grains 1kg ,2,18.90
+M10252,2026-09-28,  théière fonte ,2,39.90
+M10253,2026-10-14,MOULIN À CAFÉ,3,54.00
+M10254,2026-07-26,Mug céramique,3,12.00
+M10255,2026-10-07,Coffret dégustation,6,29.00
+M10256,2026-08-05,THÉIÈRE FONTE,1,39.90
+M10257,2026-11-19,Chocolat noir 70%,3,4.20
+M10258,2026-09-16,Théière fonte,2,39.90
+M10259,2026-10-09,Chocolat noir 70%,2,4.20
+M10260,2026-08-31,Moulin à café,1,54.00
+M10261,2026-11-30,Thé vert 100g,2,7.50
+M10262,2026-10-01,Coffret dégustation,1,29.00
+M10263,2026-11-23,Filtres papier x100,1,3.90
+M10264,2026-10-29,THÉ VERT 100G,1,7.50
+M10265,2026-09-06,THÉIÈRE FONTE,1,39.90
+M10266,2026-10-10,Chocolat noir 70%,2,4.20
+M10267,2026-10-15,FILTRES PAPIER X100,2,3.90
+M10268,2026-11-15,Mug céramique,1,12.00
+M10269,2026-11-08,  théière fonte ,6,39.90
+M10270,2026-09-22,Filtres papier x100,2,3.90
+M10271,2026-07-17,Chocolat noir 70%,2,4.20
+M10272,2026-08-31,Café en grains 1kg,1,18.90
+M10273,2026-07-30,MOULIN À CAFÉ,2,54.00
+M10274,2026-08-14,  thé vert 100g ,1,7.50
+M10275,2026-07-03,Mug céramique,1,12.00
+M10276,2026-11-10,  chocolat noir 70% ,1,4.20
+M10277,2026-09-07,THÉ VERT 100G,3,7.50
+M10278,2026-10-18,Chocolat noir 70%,2,4.20
+M10279,2026-11-25,Thé vert 100g,1,7.50
+M10280,2026-07-15,  moulin à café ,3,54.00
+M10281,2026-08-10,Chocolat noir 70%,3,4.20
+M10282,2026-07-30,THÉIÈRE FONTE,2,39.90
+M10283,2026-07-04,Théière fonte,1,39.90
+M10284,2026-08-08,Mug céramique,4,12.00
+M10285,2026-11-19,Filtres papier x100,1,3.90
+M10286,2026-09-20,Chocolat noir 70%,3,4.20
+M10287,2026-07-31,Café en grains 1kg,1,18.90
+M10288,2026-07-12,Filtres papier x100,1,3.90
+M10289,2026-09-11,Chocolat noir 70%,1,4.20
+M10290,2026-07-03,Coffret dégustation,1,29.00
+M10291,2026-09-16,Théière fonte,1,39.90
+M10292,2026-11-04,Théière fonte,2,39.90
+M10293,2026-09-01,Mug céramique,1,12.00
+M10294,2026-08-29,Coffret dégustation,2,29.00
+M10295,2026-07-03,Coffret dégustation,1,29.00
+M10296,2026-09-17,Thé vert 100g,1,7.50
+M10297,2026-10-16,Moulin à café,6,54.00
+M10298,2026-08-06,Chocolat noir 70%,1,4.20
+M10299,2026-11-11,Filtres papier x100,2,3.90
+M10300,2026-07-22,Thé vert 100g,2,7.50
+M10301,2026-10-09,THÉ VERT 100G,2,7.50
+M10302,2026-08-03,Théière fonte,1,39.90
+M10303,2026-10-09,Coffret dégustation,1,29.00
+M10304,2026-07-20,Théière fonte,1,39.90
+M10305,2026-07-28,Mug céramique,1,12.00
+M10306,2026-09-19,Filtres papier x100,1,3.90
+M10307,2026-08-23,Moulin à café,1,54.00
+M10308,2026-07-31,Thé vert 100g,1,7.50
+M10309,2026-07-11,Théière fonte,3,39.90
+M10310,2026-07-24,Théière fonte,6,39.90
+M10311,2026-07-13,Chocolat noir 70%,1,4.20
+M10312,2026-07-08,Filtres papier x100,3,3.90
+M10313,2026-11-18,  théière fonte ,1,39.90
+M10314,2026-08-05,Thé vert 100g,1,7.50
+M10315,2026-08-26,Mug céramique,1,12.00
+M10316,2026-07-22,CHOCOLAT NOIR 70%,4,4.20
+M10317,2026-07-17,Théière fonte,4,39.90
+M10318,2026-08-02,Thé vert 100g,4,7.50
+M10319,2026-09-23,Thé vert 100g,1,7.50
+M10320,2026-08-13,Filtres papier x100,3,3.90
+M10321,2026-07-08,  filtres papier x100 ,2,3.90
+M10322,2026-08-24,Mug céramique,1,12.00
+M10323,2026-08-08,Café en grains 1kg,2,18.90
+M10324,2026-09-14,Moulin à café,1,54.00
+M10325,2026-07-16,  thé vert 100g ,1,7.50
+M10326,2026-08-21,Théière fonte,2,39.90
+M10327,2026-07-05,Filtres papier x100,3,3.90
+M10328,2026-11-17,Moulin à café,1,54.00
+M10329,2026-09-21,FILTRES PAPIER X100,1,3.90
+M10330,2026-11-30,Théière fonte,1,39.90
+M10331,2026-09-10,Café en grains 1kg,3,18.90
+M10332,2026-09-30,  théière fonte ,6,39.90
+M10333,2026-08-31,Chocolat noir 70%,2,4.20
+M10334,2026-07-15,Théière fonte,2,39.90
+M10335,2026-10-08,Coffret dégustation,4,29.00
+M10336,2026-08-14,Mug céramique,1,12.00
+M10337,2026-09-30,Café en grains 1kg,2,18.90
+M10338,2026-11-23,  mug céramique ,2,12.00
+M10339,2026-11-04,CHOCOLAT NOIR 70%,1,4.20
+M10340,2026-07-15,THÉIÈRE FONTE,2,39.90
+M10341,2026-10-31,Café en grains 1kg,1,18.90
+M10342,2026-08-03,Coffret dégustation,2,29.00
+M10343,2026-09-21,Café en grains 1kg,1,18.90
+M10344,2026-08-06,Thé vert 100g,3,7.50
+M10345,2026-07-19,Coffret dégustation,2,29.00
+M10346,2026-11-28,Thé vert 100g,1,7.50
+M10347,2026-08-10,Filtres papier x100,3,3.90
+M10348,2026-09-20,Mug céramique,2,12.00
+M10349,2026-09-30,Théière fonte,2,39.90
+M10350,2026-10-05,Chocolat noir 70%,2,4.20
+M10351,2026-08-15,Café en grains 1kg,4,18.90
+M10352,2026-10-09,Café en grains 1kg,1,18.90
+M10353,2026-08-26,  thé vert 100g ,4,7.50
+M10354,2026-07-20,Théière fonte,1,39.90
+M10355,2026-07-23,Coffret dégustation,1,29.00
+M10356,2026-09-02,Thé vert 100g,1,7.50
+M10357,2026-07-01,Café en grains 1kg,1,18.90
+M10358,2026-08-12,Filtres papier x100,1,3.90
+M10359,2026-11-17,Filtres papier x100,1,3.90
+M10360,2026-11-25,THÉIÈRE FONTE,1,39.90
+M10361,2026-07-09,Chocolat noir 70%,1,4.20
+M10362,2026-07-27,Thé vert 100g,1,7.50
+M10363,2026-08-11,Thé vert 100g,2,7.50
+M10364,2026-07-24,Coffret dégustation,2,29.00
+M10365,2026-11-01,Café en grains 1kg,1,18.90
+M10366,2026-10-20,Mug céramique,1,12.00
+M10367,2026-08-18,Filtres papier x100,2,3.90
+M10368,2026-11-16,Chocolat noir 70%,2,4.20
+M10369,2026-07-25,Café en grains 1kg,1,18.90
+M10370,2026-11-03,MUG CÉRAMIQUE,1,12.00
+M10371,2026-07-23,Chocolat noir 70%,3,4.20
+M10372,2026-10-31,Théière fonte,1,39.90
+M10373,2026-09-13,  thé vert 100g ,1,7.50
+M10374,2026-10-10,Moulin à café,1,54.00
+M10375,2026-07-24,Filtres papier x100,1,3.90
+M10376,2026-10-03,Mug céramique,1,12.00
+M10377,2026-10-28,Chocolat noir 70%,1,4.20
+M10378,2026-07-16,Mug céramique,3,12.00
+M10379,2026-07-22,Coffret dégustation,3,29.00
+M10199,2026-08-22,Chocolat noir 70%,3,4.20
+M10200,2026-07-17,Thé vert 100g,3,7.50
+M10201,2026-10-02,  coffret dégustation ,1,29.00
+M10202,2026-11-03,Coffret dégustation,2,29.00
+M10203,2026-11-28,Thé vert 100g,1,7.50
+M10204,2026-08-14,Chocolat noir 70%,4,4.20
